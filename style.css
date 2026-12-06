@@ -1,0 +1,12 @@
+:root{
+--bg:#eaf2ff;
+--card:#ffffff;
+--blue:#2b6cb0;
+}
+body{font-family:Arial;text-align:center;background:var(--bg);padding:20px}
+.current-card{background:var(--card);padding:20px;border-radius:16px;max-width:500px;margin:20px auto}
+.forecast-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;overflow-x:auto}
+.forecast-card{background:var(--card);padding:15px;border-radius:12px;min-width:90px}
+input,button{padding:10px;border-radius:8px}
+button{background:var(--blue);color:white;border:none}
+.current-temp{font-size:40px}

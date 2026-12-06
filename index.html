@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WeatherNow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>WeatherNow</h1>
+<p>City Weather Dashboard</p>
+<form>
+<label for="city">Enter City Name</label><br>
+<input id="city" type="text" placeholder="e.g. Tuticorin" aria-label="Enter City Name">
+<button type="button">Search</button>
+</form>
+<section class="current-card">
+<h2 class="current-city">Tuticorin</h2>
+<p class="current-temp">25°C</p>
+<p>Mostly Clear</p>
+<p>Wind: 12 km/h | Humidity: 65%</p>
+<p>Max: 29°C | Min: 24°C</p>
+</section>
+<h2>7-Day Forecast</h2>
+<div class="forecast-row">
+<div class="forecast-card"><p>Mon</p><p>29° / 24°</p></div>
+<div class="forecast-card"><p>Tue</p><p>30° / 25°</p></div>
+<div class="forecast-card"><p>Wed</p><p>28° / 23°</p></div>
+<div class="forecast-card"><p>Thu</p><p>29° / 24°</p></div>
+<div class="forecast-card"><p>Fri</p><p>27° / 23°</p></div>
+<div class="forecast-card"><p>Sat</p><p>30° / 25°</p></div>
+<div class="forecast-card"><p>Sun</p><p>28° / 24°</p></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
